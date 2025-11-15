@@ -55,7 +55,7 @@ export const SeatMap: React.FC<SeatMapProps> = ({ seats, seatSelection, pricing 
                   <span className="text-sm font-bold text-neutral-dark bg-neutral-light px-3 py-1 rounded-md min-w-fit">
                     {section}{row}
                   </span>
-                  <div className="grid grid-cols-8 gap-4">
+                  <div className="flex gap-2 overflow-x-auto md:grid md:grid-cols-8 md:gap-4 md:overflow-x-visible p-2">
                     {rowSeats
                       .sort((a, b) => a.id.localeCompare(b.id))
                       .map((seat) => (
@@ -72,6 +72,7 @@ export const SeatMap: React.FC<SeatMapProps> = ({ seats, seatSelection, pricing 
                         />
                       ))}
                   </div>
+
 
                 </div>
               </div>
