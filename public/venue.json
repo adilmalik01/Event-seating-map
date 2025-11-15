@@ -1,0 +1,80 @@
+{
+  "event": {
+    "name": "Concert 2025",
+    "date": "13-11-2025",
+    "time": "7:00 PM to 10:00 PM",
+    "venue": "Expo Center",
+    "location": "Karachi, PK"
+  },
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A - Front",
+      "rows": [
+        {
+          "number": "1",
+          "seats": [
+            {"id": "A1-1", "section": "A", "row": "1", "x": 50, "y": 100, "priceTier": "standard", "status": "available"},
+            {"id": "A1-2", "section": "A", "row": "1", "x": 80, "y": 100, "priceTier": "standard", "status": "available"},
+            {"id": "A1-3", "section": "A", "row": "1", "x": 110, "y": 100, "priceTier": "standard", "status": "reserved"},
+            {"id": "A1-4", "section": "A", "row": "1", "x": 140, "y": 100, "priceTier": "standard", "status": "available"},
+            {"id": "A1-5", "section": "A", "row": "1", "x": 170, "y": 100, "priceTier": "premium", "status": "available"},
+            {"id": "A1-6", "section": "A", "row": "1", "x": 200, "y": 100, "priceTier": "premium", "status": "sold"},
+            {"id": "A1-7", "section": "A", "row": "1", "x": 230, "y": 100, "priceTier": "premium", "status": "available"},
+            {"id": "A1-8", "section": "A", "row": "1", "x": 260, "y": 100, "priceTier": "premium", "status": "available"}
+          ]
+        },
+        {
+          "number": "2",
+          "seats": [
+            {"id": "A2-1", "section": "A", "row": "2", "x": 50, "y": 140, "priceTier": "standard", "status": "available"},
+            {"id": "A2-2", "section": "A", "row": "2", "x": 80, "y": 140, "priceTier": "standard", "status": "available"},
+            {"id": "A2-3", "section": "A", "row": "2", "x": 110, "y": 140, "priceTier": "standard", "status": "held"},
+            {"id": "A2-4", "section": "A", "row": "2", "x": 140, "y": 140, "priceTier": "standard", "status": "available"},
+            {"id": "A2-5", "section": "A", "row": "2", "x": 170, "y": 140, "priceTier": "premium", "status": "available"},
+            {"id": "A2-6", "section": "A", "row": "2", "x": 200, "y": 140, "priceTier": "premium", "status": "available"},
+            {"id": "A2-7", "section": "A", "row": "2", "x": 230, "y": 140, "priceTier": "premium", "status": "available"},
+            {"id": "A2-8", "section": "A", "row": "2", "x": 260, "y": 140, "priceTier": "premium", "status": "available"}
+          ]
+        },
+        {
+          "number": "3",
+          "seats": [
+            {"id": "A3-1", "section": "A", "row": "3", "x": 50, "y": 180, "priceTier": "standard", "status": "available"},
+            {"id": "A3-2", "section": "A", "row": "3", "x": 80, "y": 180, "priceTier": "standard", "status": "sold"},
+            {"id": "A3-3", "section": "A", "row": "3", "x": 110, "y": 180, "priceTier": "standard", "status": "available"},
+            {"id": "A3-4", "section": "A", "row": "3", "x": 140, "y": 180, "priceTier": "standard", "status": "available"},
+            {"id": "A3-5", "section": "A", "row": "3", "x": 170, "y": 180, "priceTier": "premium", "status": "available"},
+            {"id": "A3-6", "section": "A", "row": "3", "x": 200, "y": 180, "priceTier": "premium", "status": "available"},
+            {"id": "A3-7", "section": "A", "row": "3", "x": 230, "y": 180, "priceTier": "vip", "status": "available"},
+            {"id": "A3-8", "section": "A", "row": "3", "x": 260, "y": 180, "priceTier": "vip", "status": "available"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B - Standard",
+      "rows": [
+        {
+          "number": "1",
+          "seats": [
+            {"id": "B1-1", "section": "B", "row": "1", "x": 50, "y": 280, "priceTier": "standard", "status": "available"},
+            {"id": "B1-2", "section": "B", "row": "1", "x": 80, "y": 280, "priceTier": "standard", "status": "available"},
+            {"id": "B1-3", "section": "B", "row": "1", "x": 110, "y": 280, "priceTier": "standard", "status": "available"},
+            {"id": "B1-4", "section": "B", "row": "1", "x": 140, "y": 280, "priceTier": "standard", "status": "available"},
+            {"id": "B1-5", "section": "B", "row": "1", "x": 170, "y": 280, "priceTier": "premium", "status": "available"},
+            {"id": "B1-6", "section": "B", "row": "1", "x": 200, "y": 280, "priceTier": "premium", "status": "available"},
+            {"id": "B1-7", "section": "B", "row": "1", "x": 230, "y": 280, "priceTier": "vip", "status": "sold"},
+            {"id": "B1-8", "section": "B", "row": "1", "x": 260, "y": 280, "priceTier": "vip", "status": "available"}
+          ]
+        }
+      ]
+    }
+  ],
+  "pricing": {
+    "standard": 50,
+    "premium": 75,
+    "vip": 120
+  }
+}
